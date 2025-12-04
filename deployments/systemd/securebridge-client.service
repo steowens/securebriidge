@@ -1,0 +1,30 @@
+[Unit]
+Description=SecureBridge Client - On-Premise Bridge Client
+After=network-online.target ollama.service
+Wants=network-online.target
+# If using Ollama, uncomment the following line:
+# Requires=ollama.service
+
+[Service]
+Type=simple
+User=securebridge
+Group=securebridge
+WorkingDirectory=/opt/securebridge
+ExecStart=/usr/local/bin/securebridge-client -config /etc/securebridge/client.yaml
+Restart=always
+RestartSec=5
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/log/securebridge
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=securebridge-client
+
+[Install]
+WantedBy=multi-user.target

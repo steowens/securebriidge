@@ -1,0 +1,24 @@
+client:
+  server_url: "ws://localhost:8080/appliance/connect"
+  api_key: "test-appliance-key-1"
+  appliance_id: "local-gpu-1"
+  name: "Local GPU Box"
+
+local_api:
+  url: "http://localhost:11434"
+  type: "openai"
+  timeout: 60s
+
+connection:
+  reconnect: true
+  reconnect_interval: 5s
+  max_reconnect_interval: 60s
+  heartbeat_interval: 30s
+
+logging:
+  level: "info"
+  format: "json"
+
+metrics:
+  enabled: true
+  port: 9091

@@ -1,0 +1,40 @@
+server:
+  port: 8080
+  tls:
+    enabled: false
+    cert: /path/to/cert.pem
+    key: /path/to/key.pem
+
+auth:
+  api_keys:
+    - key: "test-api-key-1"
+      name: "Test Client"
+      rate_limit: 100
+    - key: "test-api-key-2"
+      name: "Production Client"
+      rate_limit: 1000
+  appliance_keys:
+    - key: "test-appliance-key-1"
+      name: "Local GPU Box"
+    - key: "test-appliance-key-2"
+      name: "Remote Server"
+
+fallback:
+  enabled: false
+  provider: "anthropic"
+  api_key: "${ANTHROPIC_API_KEY}"
+  trigger: "appliance_unavailable"
+
+routing:
+  strategy: "round_robin"
+  health_check_interval: 30s
+  request_timeout: 60s
+
+logging:
+  level: "info"
+  format: "json"
+
+metrics:
+  enabled: true
+  port: 9090
+  path: "/metrics"

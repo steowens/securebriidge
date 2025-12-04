@@ -1,0 +1,87 @@
+WORKER COLLECTIVE EXCEPTION TO AGPL3
+Version 1.0
+
+This exception is granted under Section 7 of the GNU Affero General Public 
+License version 3.
+
+EXCEPTION FOR WORKER-OWNED COLLECTIVES
+
+In addition to the permissions granted under the GNU Affero General Public 
+License version 3, you are granted permission to use this software in 
+unmodified form without the source disclosure requirements of Section 13, 
+provided that ALL of the following conditions are met:
+
+1. OWNERSHIP STRUCTURE: The organization using this software must be owned 
+   entirely and exclusively by its workers, with no external shareholders, 
+   investors, or equity holders who do not actively work in the organization.
+
+2. GOVERNANCE: All workers must have equal voting rights in organizational 
+   decisions, regardless of seniority, role, or capital contribution.
+
+3. PROFIT DISTRIBUTION: Any surplus revenue must be distributed among workers 
+   according to democratically agreed-upon formulas, or reinvested in the 
+   organization. No distribution to non-worker equity holders is permitted.
+
+4. NO CAPITALIST DEPENDENCIES: The organization must not:
+   - Accept venture capital or private equity investment
+   - Have debt obligations that give creditors control over operations
+   - Be a subsidiary of or controlled by a non-qualifying entity
+   - Contract labor where contractors lack ownership rights
+
+If modifications are made to the software, this exception does NOT apply and 
+all AGPL3 terms apply in full.
+
+VERIFICATION AND GOOD FAITH COMPLIANCE
+
+1. SELF-CERTIFICATION
+   Upon first use of this software under this exception, the organization must 
+   maintain documentation demonstrating compliance with the above conditions, 
+   including but not limited to:
+   - Articles of incorporation or equivalent founding documents
+   - Bylaws establishing equal voting rights
+   - Financial records showing ownership and profit distribution structures
+   - Employment/membership records demonstrating worker-ownership
+
+2. DISCLOSURE OBLIGATION
+   The copyright holder(s) or their designated representatives may request, in 
+   writing, evidence of compliance with this exception. The organization must 
+   provide such documentation within 30 days of the request. Failure to provide 
+   adequate documentation shall be treated as evidence of non-compliance.
+
+3. GOOD FAITH INTERPRETATION
+   Organizations acting in good faith to comply with the spirit and letter of 
+   this exception shall be granted reasonable accommodation for:
+   - Transitional structures (organizations actively converting to qualifying 
+     structures, with documented plans and timelines not exceeding 24 months)
+   - De minimis violations (temporary, unintentional deviations affecting less 
+     than 5% of the workforce or revenue)
+   - Reasonable business necessities (e.g., standard commercial loans without 
+     control provisions, temporary contractors for specialized work representing 
+     less than 10% of total labor hours)
+
+4. CURE PERIOD
+   Upon discovery of non-compliance, whether by self-audit or copyright holder 
+   notification, the organization shall have 90 days to:
+   - Cease use of the software under this exception, OR
+   - Cure the non-compliance and restore qualifying status, OR
+   - Comply with full AGPL3 terms including Section 13 source disclosure
+
+   During this cure period, continued use is permitted. After the cure period, 
+   failure to take one of these actions constitutes willful infringement.
+
+5. ARBITRATION PREFERENCE
+   Disputes regarding qualification under this exception should first be 
+   submitted to binding arbitration before pursuing legal action, with 
+   arbitrator costs split equally between parties. Either party may reject 
+   arbitration in favor of standard legal proceedings.
+
+6. NO WARRANTY OF QUALIFICATION
+   This exception does not create any obligation for copyright holders to 
+   affirmatively verify or approve any organization's qualification. The burden 
+   of compliance rests entirely with the using organization.
+
+7. WILLFUL MISREPRESENTATION
+   Organizations that knowingly misrepresent their structure to claim this 
+   exception waive the cure period and are immediately subject to full AGPL3 
+   terms, enforcement actions, and any applicable statutory damages.
+

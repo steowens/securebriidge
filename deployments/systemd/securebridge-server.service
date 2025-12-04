@@ -1,0 +1,31 @@
+[Unit]
+Description=SecureBridge Server - Secure Remote Access Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=securebridge
+Group=securebridge
+WorkingDirectory=/opt/securebridge
+ExecStart=/usr/local/bin/securebridge-server -config /etc/securebridge/server.yaml
+Restart=always
+RestartSec=5
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/log/securebridge
+
+# Environment
+Environment="ANTHROPIC_API_KEY="
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=securebridge-server
+
+[Install]
+WantedBy=multi-user.target
